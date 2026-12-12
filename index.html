@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sean Pham — Web Developer · Games & Websites</title>
+<meta name="description" content="Sean Pham — web developer building games with vibe coding, and websites too.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="dock" aria-label="Primary">
+  <div class="bar glass">
+    <a href="#top" class="on">Home</a>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+  </div>
+  <a href="#contact" class="cta">Contact</a>
+</nav>
+
+<header class="hero" id="top">
+  <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+  <div class="wrap">
+    <p class="eyebrow rv">Sean Pham · Developer</p>
+    <h1 class="rv">Playful ideas.<br><span>Premium craft.</span></h1>
+    <p class="lead rv">Web developer first — now building games with vibe coding, and still crafting websites. Smooth, fast and a little playful.</p>
+    <div class="btns rv">
+      <a class="btn p" href="#work">See my work</a>
+      <a class="btn s" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <h2 class="rv">Selected work.</h2>
+    <p class="sub rv">Starting with games — three shipped and live. Website projects are on the way.</p>
+
+    <div class="grid">
+      <!-- SpotQuest -->
+      <article class="card feature rv">
+        <div class="shot"><img src="assets/spotquest.jpg" alt="SpotQuest 3D — a miniature 3D village diorama" loading="lazy"></div>
+        <div class="body">
+          <span class="eyebrow">3D Puzzle · Web</span>
+          <h3>SpotQuest 3D</h3>
+          <p>Spot the differences between two miniature 3D dioramas. 13 hand-built 3D worlds plus 20 SVG pictures in 2D mode, with Vietnamese and English UI.</p>
+          <div class="stats"><div><b>33</b><span>levels</span></div><div><b>13</b><span>3D worlds</span></div><div><b>2</b><span>languages</span></div></div>
+          <div class="tags"><span class="tag">Next.js 16</span><span class="tag">React 19</span><span class="tag">three.js</span><span class="tag">Tailwind 4</span><span class="tag">Vitest</span></div>
+          <div class="btns" style="justify-content:flex-start;margin-top:10px"><a class="btn p" href="https://playspotquest.vercel.app" target="_blank" rel="noopener">Play now</a></div>
+        </div>
+      </article>
+
+      <!-- Christmas Wish Tree -->
+      <article class="card feature rev rv">
+        <div class="shot"><img src="assets/wishtree.jpg" alt="Christmas Wish Tree — a 3D snowy village with a decorated tree" loading="lazy"></div>
+        <div class="body">
+          <span class="eyebrow">Interactive 3D · Seasonal</span>
+          <h3>Christmas Wish Tree</h3>
+          <p>Hang a wish on a 3D tree and read the wishes of others. Swipe 360°, write or record a wish, and listen to a holiday soundtrack under falling snow.</p>
+          <div class="tags"><span class="tag">Next.js 16</span><span class="tag">three.js</span><span class="tag">Drizzle ORM</span><span class="tag">Voice wishes</span><span class="tag">EN / VI</span></div>
+          <div class="btns" style="justify-content:flex-start;margin-top:10px"><a class="btn p" href="https://uswishes.vercel.app" target="_blank" rel="noopener">Make a wish</a></div>
+        </div>
+      </article>
+
+      <!-- Sudoku -->
+      <article class="card feature rv">
+        <div class="shot sdk" aria-label="Sudoku Tournaments preview">
+          <div class="g" id="sdk" aria-hidden="true"></div>
+          <div class="lb glass"><b>Leaderboard</b>1 · Mai — 03:41<br>2 · Alex — 04:12<br>3 · Sam — 05:02</div>
+        </div>
+        <div class="body">
+          <span class="eyebrow">Multiplayer · PWA</span>
+          <h3>Sudoku Tournaments</h3>
+          <p>Private, asynchronous tournaments. Everyone gets the same puzzle and a server-timed clock; the leaderboard ranks by completion time. Join with a 4-character code — no account needed.</p>
+          <div class="tags"><span class="tag">Next.js 15</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Google sign-in</span><span class="tag">Installable PWA</span></div>
+          <div class="btns" style="justify-content:flex-start;margin-top:10px"><a class="btn p" href="https://sudokuto.vercel.app" target="_blank" rel="noopener">Play now</a></div>
+        </div>
+      </article>
+
+      <!-- Websites: coming soon -->
+      <article class="card soon rv">
+        <span class="eyebrow">Websites</span>
+        <h3>Web projects — coming soon</h3>
+        <p>I'm still building websites too. Client and personal projects will land here.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <h2>Web developer.<br>Game maker.</h2>
+      <p>I started as a web developer, and I still build websites. Lately I've been turning game ideas into playable products with vibe coding — working with AI to go from idea to live game fast.</p>
+      <p>The games above are live, with real rules, saved data where needed, and a deploy pipeline. More websites are coming to this portfolio soon.</p>
+    </div>
+    <div class="skills rv">
+      <span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">three.js</span>
+      <span class="tag">Tailwind CSS</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Drizzle</span>
+      <span class="tag">Vitest</span><span class="tag">Vercel</span><span class="tag">PWA</span><span class="tag">SVG &amp; Canvas</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="card rv">
+      <h2>Let's make something fun.</h2>
+      <p>Open to website, game and interactive projects.</p>
+      <div class="btns"><a class="btn" href="mailto:seanphamdrg@gmail.com">seanphamdrg@gmail.com</a>
+      <a class="btn" href="https://github.com/seansearoom" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Sean Pham. Design inspired by the AI UX Playground iOS 27 kit.</footer>
+
+<script>
+// Sudoku mock grid
+(()=>{const s="530070000600195000098000060800060003400803001700020006060000280000419005000080079";
+const el=document.getElementById('sdk');
+el.innerHTML=[...s].map((c,i)=>`<i${c==='0'&&i%7===0?' class="u"':''}>${c==='0'?(i%7===0?(i%9)+1:''):c}</i>`).join('')})();
+// scroll reveal + dock highlight
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add('in'),io.unobserve(e.target))),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+const links=[...document.querySelectorAll('.dock .bar a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['top','work','about'].forEach(id=>so.observe(document.getElementById(id)));
+</script>
+</body>
+</html>
